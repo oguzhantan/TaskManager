@@ -1,0 +1,43 @@
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* Küçük ekranlarda satır kaydırma */
+}
+
+.filterButton {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  color: #333;
+}
+
+.filterButton:hover {
+  background: #e5e5e5;
+}
+
+.activeFilter {
+  background: #4F46E5 !important;
+  color: white !important;
+  border-color: #4F46E5 !important;
+}
+
+/* Mobil uyumluluk */
+@media (max-width: 640px) {
+  .filterBar {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .filterButton {
+    width: 80%; /* Butonlar daha büyük ve dokunulabilir */
+    text-align: center;
+    padding: 10px 0;
+  }
+}

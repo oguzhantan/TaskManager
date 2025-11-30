@@ -1,0 +1,23 @@
+# =======================
+# Backend (.NET 8)
+# =======================
+bin/
+obj/
+*.user
+*.vs
+*.db
+*.log
+appsettings.Development.json
+
+# =======================
+# Frontend (React / Node)
+# =======================
+node_modules/
+dist/
+.env
+
+# =======================
+# Genel
+# =======================
+*.DS_Store
+.vscode/

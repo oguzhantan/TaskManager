@@ -1,0 +1,104 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  word-wrap: break-word;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.description {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.status {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.statusLabel {
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.due {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 8px;
+  margin-top: auto; /* Butonlar card altına yapışsın */
+}
+
+.updateButton,
+.deleteButton {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 0.9rem;
+  flex: 1; /* Butonlar eşit genişlikte */
+}
+
+.updateButton {
+  background: #4f46e5;
+}
+.updateButton:hover {
+  background: #4338ca;
+}
+
+.deleteButton {
+  background: #dc2626;
+}
+.deleteButton:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .description,
+  .due,
+  .status {
+    font-size: 0.9rem;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+  }
+
+  .updateButton,
+  .deleteButton {
+    flex: unset;
+    width: 100%;
+  }
+}

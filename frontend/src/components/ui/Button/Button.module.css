@@ -1,0 +1,26 @@
+.button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 0.9rem;
+  flex: 1; /* Eşit genişlikte */
+}
+
+.primary {
+  background: #4f46e5;
+}
+
+.primary:hover {
+  background: #4338ca;
+}
+
+.danger {
+  background: #dc2626;
+}
+
+.danger:hover {
+  background: #b91c1c;
+}
